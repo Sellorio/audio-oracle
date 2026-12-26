@@ -1,0 +1,7 @@
+<RCC>
+  <qresource prefix="/">
+    <file>icon.png</file>
+    <file alias="qtwebengine_devtools_resources.pak">/usr/share/qt6/resources/qtwebengine_devtools_resources.pak</file>
+    <file alias="LICENSE.Chromium">/usr/share/licenses/qt6-qtwebengine/LICENSE.Chromium</file>
+  </qresource>
+</RCC>
